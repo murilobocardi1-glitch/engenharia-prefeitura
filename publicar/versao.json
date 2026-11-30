@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.48.66",
+  "versao": "1.8.49.67",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "94b32fb79723a83ac9b2baf0b94789614354941d5566a73d7727ed65daeb8dff",
-  "tamanho": 21038095,
-  "novidades": "Medições: botão Abrir em cada medição mostra a planilha, o diário de obra e o relatório fotográfico num clique",
+  "sha256": "f9302f3ae55652df82556a8b7c6f7c4a5696515c4c8d0aaf679aede1c877803f",
+  "tamanho": 21043918,
+  "novidades": "Convênios: lista do Transferegov de Lambari, separada em Em execução, Prestação de contas, Concluído e Anulado, com aviso de vigência acabando",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
