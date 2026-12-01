@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.50.68",
+  "versao": "1.8.51.69",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "9d5e7d0aa2eb1a88b1a7e24e09a35f8d6f4422b7fddab683f411f4efee61a295",
-  "tamanho": 21058099,
-  "novidades": "Atualização automática: se ninguém clicar em Atualizar, a versão nova entra sozinha ao fechar ou abrir o app; cópias antigas do app passam a abrir a versão instalada e os atalhos são corrigidos",
+  "sha256": "6a55feda1a07cb8a3534084ba1f9c0f3af126ac4bc9e6ee53a04052fd07937f2",
+  "tamanho": 21056025,
+  "novidades": "Obra: quadros mais claros, com Já pago, Aguardando pagamento e Falta executar, que somados dão o valor do contrato, e uma barra com as três partes",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
