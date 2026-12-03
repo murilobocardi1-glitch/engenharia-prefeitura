@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.51.69",
+  "versao": "1.8.53.71",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "6a55feda1a07cb8a3534084ba1f9c0f3af126ac4bc9e6ee53a04052fd07937f2",
-  "tamanho": 21056025,
-  "novidades": "Obra: quadros mais claros, com Já pago, Aguardando pagamento e Falta executar, que somados dão o valor do contrato, e uma barra com as três partes",
+  "sha256": "542569ccec481e6ae66ddb9276171cedd1f79e02ff8e30d5be268bcf1657e2cf",
+  "tamanho": 21064095,
+  "novidades": "Projetos de Terceiros: o projeto de drenagem do Centro abre o mapa da rede sobre o satélite, com tubos, poços de visita e bocas de lobo nas coordenadas do projeto",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
