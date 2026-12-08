@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.58.92",
+  "versao": "1.8.59.93",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "7e0a6d18ca12c90a65d2c497cba1896c2759aa979ffb554f2a9e1a0f3ff9749f",
-  "tamanho": 21090865,
-  "novidades": "Mapa: o botão \"Como chegar\" abre o Google Maps com a rota até a obra ou o projeto",
+  "sha256": "6653119b98235203c94e949c3aef955e0e6164b45789de21afa1a87d1abe720f",
+  "tamanho": 21092715,
+  "novidades": "Mapa: filtro por ano (2025, 2026) e a última foto da obra aparece no balão ao tocar no ponto",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
