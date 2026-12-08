@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.59.93",
+  "versao": "1.8.60.94",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "6653119b98235203c94e949c3aef955e0e6164b45789de21afa1a87d1abe720f",
-  "tamanho": 21092715,
-  "novidades": "Mapa: filtro por ano (2025, 2026) e a última foto da obra aparece no balão ao tocar no ponto",
+  "sha256": "75dbbd47f8f895265a7164d3d80b03de0609fe132e939bdd34664237d17390b7",
+  "tamanho": 21092287,
+  "novidades": "Janela da obra mais limpa: a barra repetida de executado saiu, fica só o Andamento da obra",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
