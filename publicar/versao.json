@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.63.97",
+  "versao": "1.8.64.98",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "caf8885a9fa6a00f36337b22728825646361237f82f61e59254fed063e3565df",
-  "tamanho": 21099142,
-  "novidades": "Mapa: a foto da obra aparece no balão também nas obras ligadas pela aba Atividades (ex.: Quadra do CEMEI)",
+  "sha256": "10d49a5c68517f5bd5861cc1dcc878c30f5789211111309b3357906582226a0b",
+  "tamanho": 21099454,
+  "novidades": "Início: os laudos técnicos do ano aparecem junto dos protocolos (aba Laudos da planilha)",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
