@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.62.96",
+  "versao": "1.8.63.97",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "785501fee754b17224ee08a4b75b934af0a19c5fc78adfb8d00351b70d88f4f7",
-  "tamanho": 21097807,
-  "novidades": "Projetos Entregues em ordem de entrega: o mais recente primeiro, pela data da planilha",
+  "sha256": "caf8885a9fa6a00f36337b22728825646361237f82f61e59254fed063e3565df",
+  "tamanho": 21099142,
+  "novidades": "Mapa: a foto da obra aparece no balão também nas obras ligadas pela aba Atividades (ex.: Quadra do CEMEI)",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
