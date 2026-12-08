@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.55.73",
+  "versao": "1.8.56.81",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "5e7ef4df9486a5c4170f5e08c33c424af601ed458fb09c3465c6d0f6c503f873",
-  "tamanho": 21091443,
-  "novidades": "Conexão mais firme: o app passa a usar os certificados do Windows, como o navegador, e não fica mais \"Sem conexão\" em computadores com antivírus que inspecionam a internet; quando não conseguir baixar, o aviso diz o motivo. Também: ficha do mapa da rede de drenagem mais larga e organizada",
+  "sha256": "eeee03569146482ec6ab45f78e00d6f71ab9b3f1289fd6ecc2a81e84667abc97",
+  "tamanho": 21088602,
+  "novidades": "Rodapé mais fino: sobra mais espaço na tela para ver as obras",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
