@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.64.98",
+  "versao": "1.8.65.99",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "10d49a5c68517f5bd5861cc1dcc878c30f5789211111309b3357906582226a0b",
-  "tamanho": 21099454,
-  "novidades": "Início: os laudos técnicos do ano aparecem junto dos protocolos (aba Laudos da planilha)",
+  "sha256": "458b16ffcdab7a84907955a75d8e5c3c3635df823b103eb719ee0fb8609216eb",
+  "tamanho": 21092343,
+  "novidades": "Início: letra maior na linha dos laudos técnicos",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
