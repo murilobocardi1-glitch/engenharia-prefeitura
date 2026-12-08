@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.56.81",
+  "versao": "1.8.57.91",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "eeee03569146482ec6ab45f78e00d6f71ab9b3f1289fd6ecc2a81e84667abc97",
-  "tamanho": 21088602,
-  "novidades": "Rodapé mais fino: sobra mais espaço na tela para ver as obras",
+  "sha256": "2c552761cf77a212db600aa42cbc4f4e920920248a0a301e357dd2bc4a699edd",
+  "tamanho": 21090377,
+  "novidades": "Mapa com ícones novos: obra em andamento (capacete azul), paralisada (X vermelho), finalizada (visto verde) e projeto finalizado (roxo)",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
