@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.65.99",
+  "versao": "1.8.66.101",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "458b16ffcdab7a84907955a75d8e5c3c3635df823b103eb719ee0fb8609216eb",
-  "tamanho": 21092343,
-  "novidades": "Início: letra maior na linha dos laudos técnicos",
+  "sha256": "c47f4b005307a9c12348264b14a8ee78e9bd560005ee18b6c982428b5fdeb7f0",
+  "tamanho": 21092198,
+  "novidades": "Virada de ano automática: em 1º de janeiro o painel passa para 2027 e mostra o total de 2026 embaixo, para comparar",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
