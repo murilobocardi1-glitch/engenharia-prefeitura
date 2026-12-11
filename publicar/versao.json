@@ -1,0 +1,8 @@
+{
+  "versao": "1.8.67.131",
+  "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/teste/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
+  "sha256": "50ccc1b00a409697dbcffff0e1bbe7a6bdac3e0eb2b5183f35f6fe1b498d2227",
+  "tamanho": 21098778,
+  "novidades": "TESTE: Card Obras em andamento do Início agora conta as mesmas obras da tela de Medições",
+  "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/teste/publicar/versao.json"
+}
