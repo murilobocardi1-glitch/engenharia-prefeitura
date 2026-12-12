@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.66.101",
+  "versao": "1.8.67.131",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "c47f4b005307a9c12348264b14a8ee78e9bd560005ee18b6c982428b5fdeb7f0",
-  "tamanho": 21092198,
-  "novidades": "Virada de ano automática: em 1º de janeiro o painel passa para 2027 e mostra o total de 2026 embaixo, para comparar",
+  "sha256": "50ccc1b00a409697dbcffff0e1bbe7a6bdac3e0eb2b5183f35f6fe1b498d2227",
+  "tamanho": 21098778,
+  "novidades": "Card Obras em andamento do Início agora conta as mesmas obras da tela de Medições",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
