@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.69.151",
+  "versao": "1.8.70.152",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "356864ffb349897ffef355d2ba4e36ccc924837c1c36c54d70f21ce3a56530ed",
-  "tamanho": 21107540,
-  "novidades": "Visual revisto: rótulos em letra normal, azul sem degradê, lupa desenhada na busca, valores alinhados nas tabelas e contorno de foco para quem usa o teclado",
+  "sha256": "3f8c5bbb7f3547287230c1384860f0c1148139d445f91695d96b0e9c2307a5d2",
+  "tamanho": 21110872,
+  "novidades": "Projetos Entregues e Projetos de Terceiros sem o botão de recolher o ano; visual revisto (rótulos em letra normal, azul sem degradê, lupa desenhada, valores alinhados)",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
