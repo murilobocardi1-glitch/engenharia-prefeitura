@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.67.131",
+  "versao": "1.8.68.147",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "50ccc1b00a409697dbcffff0e1bbe7a6bdac3e0eb2b5183f35f6fe1b498d2227",
-  "tamanho": 21098778,
-  "novidades": "Card Obras em andamento do Início agora conta as mesmas obras da tela de Medições",
+  "sha256": "815994388bf6ba25cba45e147cdb3b6d1b719e4fd08b9a85ae8ad1560e546624",
+  "tamanho": 21108974,
+  "novidades": "Relatório do mês em PDF (escolha o mês no Início), barra de % executado nas obras de Atividades, contagem automática de laudos e de processos judiciais, botão Tela cheia e andamento da obra no mapa",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
