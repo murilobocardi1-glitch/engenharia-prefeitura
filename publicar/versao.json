@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.68.147",
+  "versao": "1.8.69.151",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "815994388bf6ba25cba45e147cdb3b6d1b719e4fd08b9a85ae8ad1560e546624",
-  "tamanho": 21108974,
-  "novidades": "Relatório do mês em PDF (escolha o mês no Início), barra de % executado nas obras de Atividades, contagem automática de laudos e de processos judiciais, botão Tela cheia e andamento da obra no mapa",
+  "sha256": "356864ffb349897ffef355d2ba4e36ccc924837c1c36c54d70f21ce3a56530ed",
+  "tamanho": 21107540,
+  "novidades": "Visual revisto: rótulos em letra normal, azul sem degradê, lupa desenhada na busca, valores alinhados nas tabelas e contorno de foco para quem usa o teclado",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
