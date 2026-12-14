@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.72.154",
+  "versao": "1.8.73.160",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "1877b5237a7a6ea23f27fb38cce69f2c248f1eb1a95a0c95ac1fe48e78dcdde9",
-  "tamanho": 21107853,
-  "novidades": "Janela da obra igual para todas (sem o cronograma da quadra); Anterior e Próxima passam só pelas obras em andamento; janela da obra maior no computador",
+  "sha256": "10a639812ff2ecf8d7e46017f7f0a10dd1f5ace6471249bc01a00343d8e758ec",
+  "tamanho": 21113652,
+  "novidades": "Pergunte à Lucarelli: botão no canto da tela para perguntar sobre obras, medições, convênios e projetos; a IA responde com os dados do painel.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
