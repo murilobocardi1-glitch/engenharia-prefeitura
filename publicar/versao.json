@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.75.177",
+  "versao": "1.8.76.181",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "0aee495bcd71ddf9b1e6bb9904790c75882e2d94bfcdc394528fb79568464680",
-  "tamanho": 21116482,
-  "novidades": "Mapa: perímetro urbano de Lambari (linha vermelha, liga e desliga na legenda). Pergunte à Lucarelli abre a resposta em PDF.",
+  "sha256": "dd5de699d9e7ac2e60fed57485b9a0bded9f582784565336f253819c87e94849",
+  "tamanho": 21193674,
+  "novidades": "Brasão de Lambari colorido no fundo da tela e logo da Lucarelli em branco no canto. Leitura das fotos dos protocolos corrigida.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
