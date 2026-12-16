@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.77.187",
+  "versao": "1.8.78.191",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "0f4f42bf14a02b3f49ec289a7d5360712b23ffd9b8b6b0ce4f3e5f88e6a225a2",
-  "tamanho": 21196519,
-  "novidades": "Atividades: \"Em fase final\" em verde-água no topo e \"Não iniciado\" em vermelho. Barra lateral com a logo da Lucarelli maior.",
+  "sha256": "e55c903f6734f7d5f9d743b5a810ce93561e1923906d00eecae9a4862dc2cbe6",
+  "tamanho": 21192549,
+  "novidades": "A IA agora se chama \"Lucarelli IA\" (botão \"Pergunte à Lucarelli IA\").",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
