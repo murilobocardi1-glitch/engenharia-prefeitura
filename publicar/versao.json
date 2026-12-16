@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.76.181",
+  "versao": "1.8.77.187",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "dd5de699d9e7ac2e60fed57485b9a0bded9f582784565336f253819c87e94849",
-  "tamanho": 21193674,
-  "novidades": "Brasão de Lambari colorido no fundo da tela e logo da Lucarelli em branco no canto. Leitura das fotos dos protocolos corrigida.",
+  "sha256": "0f4f42bf14a02b3f49ec289a7d5360712b23ffd9b8b6b0ce4f3e5f88e6a225a2",
+  "tamanho": 21196519,
+  "novidades": "Atividades: \"Em fase final\" em verde-água no topo e \"Não iniciado\" em vermelho. Barra lateral com a logo da Lucarelli maior.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
