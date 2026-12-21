@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.78.191",
+  "versao": "1.8.79.192",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "e55c903f6734f7d5f9d743b5a810ce93561e1923906d00eecae9a4862dc2cbe6",
-  "tamanho": 21192549,
-  "novidades": "A IA agora se chama \"Lucarelli IA\" (botão \"Pergunte à Lucarelli IA\").",
+  "sha256": "88ae8cb1b86dfdc1e3dc1a08f5edcaea0ec694c592fa055efaef0b19739a379a",
+  "tamanho": 21175644,
+  "novidades": "Telas mais fáceis de ler: nome completo das obras, valores numa linha só, explicação do % executado quando há aditivo não medido e uso pelo teclado.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
