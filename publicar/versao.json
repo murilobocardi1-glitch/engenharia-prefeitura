@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.80.193",
+  "versao": "1.8.81.194",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "810918fc94e08fb8d8126b9ac3616f54ab809aca25e05f5ea61a2596cdaa9309",
-  "tamanho": 21190583,
-  "novidades": "Relatório anual com todos os meses: protocolos, laudos, medições e projetos do ano num PDF só. Escolha o ano ao lado de \"Gerar relatório\".",
+  "sha256": "18ac0abefb8f293ef468cec8cfe6a0011cde4a9e8a902b4b84128ff9dfe122d7",
+  "tamanho": 21197247,
+  "novidades": "Troque o ano na tela inicial (2027, 2026 ou 2025) e veja protocolos, laudos, medições e projetos daquele ano. E relatório anual com todos os meses num PDF só.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
