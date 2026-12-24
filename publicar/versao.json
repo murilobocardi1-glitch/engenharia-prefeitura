@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.82.196",
+  "versao": "1.8.83.197",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "be8b3b5303f8dbed84842b3e43f004c6962b88e69f6fb11e16d71299f0e4de83",
-  "tamanho": 21197340,
-  "novidades": "Atividades já em 2027: laudos e perícias recomeçam do zero. O que foi feito em 2026 continua no painel de 2026.",
+  "sha256": "2dc92b1dffaa6a8b540e6434a87b0c1ff6465b23940dfb564e5625afdfb4d438",
+  "tamanho": 21199138,
+  "novidades": "Projetos de Terceiros também em 2027: o ano novo começa vazio, e os de 2026 e 2025 continuam nos botões de cada ano.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
