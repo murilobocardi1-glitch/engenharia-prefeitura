@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.83.197",
+  "versao": "1.8.84.198",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "2dc92b1dffaa6a8b540e6434a87b0c1ff6465b23940dfb564e5625afdfb4d438",
-  "tamanho": 21199138,
-  "novidades": "Projetos de Terceiros também em 2027: o ano novo começa vazio, e os de 2026 e 2025 continuam nos botões de cada ano.",
+  "sha256": "0a70949372d0b77c592a46bc435d9c8a4eae199eca13fd6d1edfae10615ffbd5",
+  "tamanho": 21198318,
+  "novidades": "Correção no iPad: ao trocar o ano na tela inicial, o painel do ano aparece na hora, sem ficar só o brasão na tela.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
