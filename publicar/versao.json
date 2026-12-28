@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.84.198",
+  "versao": "1.8.85.199",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "0a70949372d0b77c592a46bc435d9c8a4eae199eca13fd6d1edfae10615ffbd5",
-  "tamanho": 21198318,
-  "novidades": "Correção no iPad: ao trocar o ano na tela inicial, o painel do ano aparece na hora, sem ficar só o brasão na tela.",
+  "sha256": "4a4a3676bfc6235c5ec1f83bac41067d777eeeeb61c1ea7833b77536905de3c8",
+  "tamanho": 21198799,
+  "novidades": "Mapa: os anos na ordem 2027, 2026, 2025 e Todos, abrindo no ano mais novo; a busca encontra o ponto mesmo quando ele é de outro ano.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
