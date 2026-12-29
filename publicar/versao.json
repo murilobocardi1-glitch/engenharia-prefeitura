@@ -1,0 +1,8 @@
+{
+  "versao": "1.8.86.200",
+  "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/teste/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
+  "sha256": "dec12a9cfe519652b3a6a76af314c6e8886627942fbbadddbeb58e4f5fca716b",
+  "tamanho": 21201446,
+  "novidades": "TESTE: Revisão geral: títulos sem aperto em janela menor, situação comprida legível no celular, aviso de versão nova no site e fim do aviso de data faltando em obra ainda na fase de projetos.",
+  "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/teste/publicar/versao.json"
+}
