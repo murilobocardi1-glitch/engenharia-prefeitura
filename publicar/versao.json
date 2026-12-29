@@ -1,8 +1,8 @@
 {
-  "versao": "1.8.85.199",
+  "versao": "1.8.86.200",
   "url_setup": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/SETUP%20ENGENHARIA%20PREFEITURA.exe",
-  "sha256": "4a4a3676bfc6235c5ec1f83bac41067d777eeeeb61c1ea7833b77536905de3c8",
-  "tamanho": 21198799,
-  "novidades": "Mapa: os anos na ordem 2027, 2026, 2025 e Todos, abrindo no ano mais novo; a busca encontra o ponto mesmo quando ele é de outro ano.",
+  "sha256": "dec12a9cfe519652b3a6a76af314c6e8886627942fbbadddbeb58e4f5fca716b",
+  "tamanho": 21201446,
+  "novidades": "Revisão geral: títulos sem aperto em janela menor, situação comprida legível no celular, aviso de versão nova no site e fim do aviso de data faltando em obra ainda na fase de projetos.",
   "url_versao": "https://raw.githubusercontent.com/murilobocardi1-glitch/engenharia-prefeitura/main/publicar/versao.json"
 }
